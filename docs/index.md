@@ -25,6 +25,4 @@ features:
     title: 友情交流
     details: 《Root Double》鹿鸣市立超心理学研究所——872370465
     link: https://qm.qq.com/q/GUG84WjYoQ
-
-footer: 当项目迁移到服务器上时，记得在这里填上备案号
 ---
